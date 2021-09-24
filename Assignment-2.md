@@ -6,8 +6,7 @@ Coding Part
 
 Result Part
 
-https://github.com/Sterlinep/ASSIGN2/blob/main/result/Resultt1.png
-
+![](https://github.com/Sterlinep/ASSIGN2/blob/main/result/Resultt1.png)
 
 
 
