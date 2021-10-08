@@ -7,6 +7,8 @@ Assignment5_Coding
 
 Assignment5_results
 
-![](https://github.com/Sterlinep/ASSIGN2/blob/main/Result5/Lab5_result.png)
+![](https://github.com/Sterlinep/ASSIGN2/blob/main/Result5/Result.png)
 
-![](https://github.com/Sterlinep/ASSIGN2/blob/main/Result5/Lab5_result2.png)
+![](https://github.com/Sterlinep/ASSIGN2/blob/main/Result5/Result2.png)
+
+
